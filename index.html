@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Three play 00</title>
+    <style>
+   
+     @import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700&display=swap');
+      @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto+Slab:wght@400;700&display=swap');
+
+      body {
+        --gap: 40em;
+        margin: 0;
+        font-family: 'Roboto Slab', serif;
+        color: #fff;
+        background: linear-gradient(180deg, #0f578e, #8b1407);
+      }
+      nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background-color: rgba(0, 0, 0, 0.2);
+        backdrop-filter: blur(10px);
+        padding: 1em;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 10;
+        box-sizing: border-box;
+      }
+
+      .logo {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 1.5em;
+        color: #fff;
+        text-transform: uppercase;
+      }
+
+      .hamburger {
+        display: flex;
+        flex-direction: column;
+        cursor: pointer;
+      }
+
+      .hamburger div {
+        width: 25px;
+        height: 3px;
+        background-color: #fff;
+        margin: 4px 0;
+      }
+
+      #container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding-top: 5em;
+      }
+      #three-canvas {
+        z-index: -1;
+        position: fixed;
+        top: 0;
+        left: 0;
+      }
+      .content-panel, .hero-panel {
+        width: 80%;
+        border-radius: 10px;
+        padding: 2em;
+        margin-bottom: var(--gap);
+      }
+      .content-panel {
+        height: auto;
+      }
+      .hero-panel {
+        height: auto;
+      }
+      .hero-panel h1 {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 10em;
+        margin-bottom: 0.5em;
+      }
+      .content-panel h2 {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 4em;
+        margin-bottom: 0.5em;
+      }
+      p {
+        font-size: 2em;
+      }
+      a { 
+        color: #fff;
+      }
+      .content-panel p {
+        color: #e0e0e0;
+      }
+      .hero-panel#footer {
+        margin-bottom: 5em;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="logo">Animação</div>
+      <div class="hamburger">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </nav>
+    <canvas id="three-canvas"></canvas>
+      <div class="hero-panel">
+        <h1>WebGL2</h1>
+        <p> Gráficos 3D and 2D Interativos</p>
+        <p>Sem necessidade de plugins.</p>
+      </div>
+      
+      <div class="content-panel">
+        <h2>Manipulação Avançada de Texturas</h2>
+        <p>Mais controle sobre texturas, texturas 3D, texturas de múltiplas amostras</p>
+        <p>Gráficos de maior qualidade para jogos e aplicações.</p>
+      </div>
+      <div class="content-panel">
+        <h2>Transforme o Feedback</h2>
+        <p>Permite que o WebGL2 capture a saída do shader de vértices e a armazene em um buffer.</p>
+        <p>Útil em sistemas de partículas, física, onde você precisa reutilizar a saída do shader de vértices.</p>
+      </div>
+      
+      <div class="content-panel">
+        <h2>Multiplos Render Targets (MRT)</h2>
+        <p>Escreve em múltiplas texturas simultaneamente</p>
+        <p>Permite técnicas de sombreamento mais avançadas, como o sombreamento diferido</p>
+      </div>
+
+      <div class="content-panel">
+        <h2>Geometria Instanciada</h2>
+        <p>Permite renderizar muitas instâncias de forma mais eficiente.</p>
+        <p>Reduz a sobrecarga e é útil na renderização de grandes números de objetos, como vegetação, partículas ou multidões.</p>
+      </div>
+
+   
+      <div class="content-panel">
+        <h2> Objetos Buffer Uniformes (UBOs)</h2>
+        <p>Permite o compartilhamento de dados entre múltiplos shaders.</p>
+        <p>Gerenciamento mais eficiente de variáveis globais</p>
+      </div>
+      <div class="hero-panel" id="footer">
+        <h1>Explore Mais</h1>
+        <p>Novas possibilidades para gráficos baseados na web</p>
+        <p>Aprofunde-se, confira a <a href="https://registry.khronos.org/webgl/specs/latest/2.0/" target="_blank">documentação oficial.</a></p>
+      </div>
+    </div>
+    <script type="importmap">
+			{
+				"imports": {
+					"three": "https://cdn.jsdelivr.net/npm/three@0.131/build/three.module.js",
+          "jsm/": "https://cdn.jsdelivr.net/npm/three@0.131/examples/jsm/"
+        }
+			}
+		</script>
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
